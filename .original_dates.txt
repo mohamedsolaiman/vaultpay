@@ -1,0 +1,16 @@
+2024-04-26|Initial commit from Create Next App
+2024-04-26|implement initial file and folder structure
+2024-04-27|implement auth, appwrite, and database
+2024-04-27|Implement PlaidLink and Dwolla integration
+2024-04-28|Fix typo in configuration
+2024-04-28|Adding bank actions and transactions
+2024-04-29|finalize the app with all features
+2024-04-29|modify next config for build optimization
+2024-04-29|add force-dynamic for server rendering
+2024-05-01|update readme with setup instructions
+2024-05-02|add license and documentation
+2024-06-16|Create LICENSE
+2024-10-29|update dependencies and readme
+2026-01-10|update environment configuration
+2026-01-10|remove env file from tracking
+2026-02-17|fix cookie sameSite for Safari compatibility
